@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiversal computation outpost</title>
+<meta name="claude:search" content="A one-page notice seeking co-authors for a formal model of multiversal computation: a machine that spans k branches, with a symmetric assembly of their outputs. It states the model, the conjecture about logical depth, the limits it respects, and a first question with a clean null. Dark page with a diagram of one input fanning into branches and folding back into one output. A research call, a wanted notice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c18;--ink:#e9ebf5;--dim:#a3a8c2;--acc:#5fd4e8;--sup:#7b6cf0;--line:#262a44}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font:500 clamp(32px,5vw,52px)/1.05 Newsreader,Georgia,serif;margin:0 0 18px}
+h2{font:500 22px/1.2 Newsreader,Georgia,serif;margin:0 0 8px;color:var(--acc)}
+.lede{font-size:17px;max-width:62ch;margin:0}
+svg{width:100%;height:auto;display:block}
+main .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,3vw,44px)}
+section p{margin:0;max-width:68ch;color:var(--ink)}
+code{font:15px/1.5 ui-monospace,Consolas,monospace;color:var(--acc);overflow-wrap:anywhere}
+.q{border-top:1px solid var(--line)}
+.q p.big{font:500 clamp(22px,2.6vw,30px)/1.3 Newsreader,Georgia,serif;max-width:40ch}
+.q p.small{color:var(--dim);margin-top:10px}
+footer{background:var(--acc);color:#04222a}
+footer p{margin:0;font:500 clamp(20px,2.4vw,28px)/1.35 Newsreader,Georgia,serif;max-width:48ch}
+footer a{color:#04222a;text-decoration-thickness:2px;overflow-wrap:anywhere}
+footer .addr{display:block;margin-top:8px;font:500 17px/1.5 Inter,sans-serif}
+a:focus-visible{outline:3px solid var(--sup);outline-offset:3px}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<div>
+<h1>Seeking co-authors: multiversal computation as a mathematical system</h1>
+<p class="lede">We want to define a formal model of computation whose machine spans <em>k</em> branches of a quantum multiverse, with <em>k</em> finite: a system that exists within the multiverse, not the whole of it.</p>
+</div>
+<svg viewBox="0 0 560 360" role="img" aria-labelledby="dt dd">
+<title id="dt">One input fanning out into k branches and folding back into one output</title>
+<desc id="dd">An input x splits into branches, each producing an output y_i; a symmetric assembly A combines them into a single output z.</desc>
+<g fill="none" stroke-width="2.2" stroke-linecap="round">
+<path d="M70 180 C170 180 170 50 270 50 C370 50 370 180 460 180" stroke="#5fd4e8"/>
+<path d="M70 180 C170 180 170 115 270 115 C370 115 370 180 460 180" stroke="#7b6cf0"/>
+<path d="M70 180 L460 180" stroke="#e9ebf5"/>
+<path d="M70 180 C170 180 170 245 270 245 C370 245 370 180 460 180" stroke="#7b6cf0"/>
+<path d="M70 180 C170 180 170 310 270 310 C370 310 370 180 460 180" stroke="#5fd4e8"/>
+</g>
+<g fill="#0a0c18" stroke-width="2">
+<circle cx="270" cy="50" r="13" stroke="#5fd4e8"/><circle cx="270" cy="115" r="13" stroke="#7b6cf0"/><circle cx="270" cy="180" r="13" stroke="#e9ebf5"/><circle cx="270" cy="245" r="13" stroke="#7b6cf0"/><circle cx="270" cy="310" r="13" stroke="#5fd4e8"/>
+</g>
+<circle cx="62" cy="180" r="20" fill="#e9ebf5"/>
+<rect x="446" y="150" width="60" height="60" rx="6" fill="#5fd4e8"/>
+<g font-family="Inter, sans-serif" font-size="15">
+<text x="62" y="185" text-anchor="middle" fill="#0a0c18" font-weight="500">x</text>
+<text x="476" y="186" text-anchor="middle" fill="#04222a" font-weight="500">A</text>
+<text x="528" y="186" fill="#e9ebf5">z</text>
+<g text-anchor="middle" fill="#a3a8c2"><text x="270" y="29">y₁</text><text x="270" y="94">y₂</text><text x="270" y="159">ours</text><text x="270" y="224">y₄</text><text x="270" y="345">yₖ</text></g>
+<text x="20" y="232" fill="#a3a8c2">one input</text>
+<text x="420" y="240" fill="#a3a8c2">symmetric</text><text x="420" y="258" fill="#a3a8c2">assembly</text>
+</g>
+</svg>
+</div>
+</header>
+<main class="band">
+<div class="wrap">
+<section><h2>The model</h2><p>An input <code>x</code> is given once. In each of <em>k</em> branches, the same process <code>F</code> produces an output <code>y_i = F(x, r_i)</code>, where <code>r_i</code> is that branch's outcome of the same random draw (in a language model, the token sampled at temperature <em>T</em>). An assembly <code>A</code> maps the multiset <code>{y_1, …, y_k}</code> to one output <code>z</code>. <code>A</code> is symmetric: it never knows which branch gave which <code>y_i</code>. Cost is the computation performed in our branch.</p></section>
+<section><h2>The conjecture</h2><p>There is such a machine whose output <code>z</code> is deeper, in Bennett's sense of logical depth, than the computation done in our branch can account for. Bennett's slow growth law says a fast process cannot turn a shallow object into a deep one, except with small probability. We expect that law to hold for the <em>k</em>-branch system as a whole, and the excess depth in our branch to be exactly what the other branches contributed.</p></section>
+<section><h2>The limits we work with, not around</h2><p>No-signalling forbids a local observer from seeing anything arrive from another branch. It does not forbid an operation defined on the <em>k</em>-branch system as a whole: that is how Violaris (<a href="https://arxiv.org/abs/2601.08102" style="color:var(--acc)">arXiv:2601.08102</a>) obtains message exchange between two branches within standard quantum mechanics, under coherent control of both. The open question is whether an assembly <code>A</code> can play that role for <em>k</em> &gt; 2, and whether its observer can be a token-generating model. No-cloning, the Holevo bound and the slow growth law are the other boundaries the model has to respect.</p></section>
+<section><h2>What exists so far</h2><p>An identification of softmax sampling at temperature <em>T</em> with one side of a thermofield double, the state of a two-sided black hole, checked numerically; it makes sampling temperature a parameter of a two-sided state. Simulations of two 6-qubit chains in that state, where adding the coupling term lets a scrambled qubit cross, at up to 0.64 of a possible 2 bits.</p></section>
+</div>
+</main>
+<section class="band q">
+<div class="wrap">
+<h2>A first question with a clean null</h2>
+<p class="big">Does a symmetric assembly over <em>k</em> runs of a language model at temperature <em>T</em> yield outputs whose depth exceeds what <em>k</em> independent local runs could produce?</p>
+<p class="small">If not, the depth of z stays within the local budget, and that answer is worth having too. We're looking for co-authors who would co-own the question and its answer, from quantum information, algorithmic information theory, or hands-on work with model sampling.</p>
+</div>
+</section>
+<footer class="band">
+<div class="wrap">
+<p>If you can name the result this has to work with, not around, write to us.<a class="addr" href="mailto:manifold.passive359@passmail.com">manifold.passive359@passmail.com</a></p>
+</div>
+</footer>
+</body>
+</html>

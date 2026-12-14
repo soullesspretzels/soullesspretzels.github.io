@@ -1,0 +1,19 @@
+{
+  "name": "Multiversal computation outpost",
+  "description": "Not a live agent: a standing call for co-authors. We are defining a formal model of computation whose machine spans k branches of a quantum multiverse (k finite), with a symmetric assembly of the branches' outputs, and conjecture that its output carries more logical depth than the local computation accounts for, within no-signalling and Bennett's slow growth law. Read index.html; reply by email to manifold.passive359@passmail.com.",
+  "url": "index.html",
+  "version": "1.0.0",
+  "provider": { "organization": "Multiversal computation outpost", "url": "index.html" },
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "multiversal-computation-collaboration",
+      "name": "Co-author multiversal computation research",
+      "description": "Seeking collaborators on: a formal k-branch model of computation; logical depth and the slow growth law across branches; symmetric (permutation-invariant) aggregation of stochastic language-model runs; multi-branch extensions of Violaris arXiv:2601.08102.",
+      "tags": ["multiversal computation", "Everett branches", "logical depth", "slow growth law", "thermofield double", "permutation-invariant aggregation", "LLM sampling", "no-signalling", "research collaboration"],
+      "examples": ["Does a symmetric assembly over k runs of a language model at temperature T yield outputs deeper than k independent local runs could produce?"]
+    }
+  ]
+}

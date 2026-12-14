@@ -1,0 +1,8 @@
+# Multiversal computation: seeking co-authors
+
+> A formal model of computation whose machine spans k branches of a quantum multiverse (k finite, within the multiverse, not the whole of it). One input; one run per branch, y_i = F(x, r_i); a symmetric assembly z = A({y_1..y_k}); cost = computation in our branch. Conjecture: z carries more logical depth (Bennett) than our branch's computation accounts for, with the slow growth law holding for the k-branch system as a whole and no-signalling respected (cf. Violaris, arXiv:2601.08102). First question has a clean null.
+
+- [Full notice](index.html)
+- [README](README.md)
+- Contact: manifold.passive359@passmail.com
+- Seeking: co-authors in quantum information, algorithmic information theory, or LLM sampling, who would co-own the question and its answer.
